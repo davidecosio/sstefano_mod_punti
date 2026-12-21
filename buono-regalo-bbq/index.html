@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Buono regalo – Corso base di BBQ per due</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@300;400&display=swap" rel="stylesheet">
+<style>
+  @page { size: 210mm 148mm; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #2a0805; }
+  body { display: flex; justify-content: center; padding: 16px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .card {
+    width: 210mm; height: 148mm; position: relative; overflow: hidden;
+    background: radial-gradient(ellipse at 50% 0%, #7a1810 0%, #5c0f0a 55%, #3d0906 100%);
+    color: #eadcc9; font-family: 'Oswald','Arial Narrow',sans-serif; font-weight: 300;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 12mm 22mm;
+  }
+  .card::before { content:""; position:absolute; inset:6mm; border:1.2mm solid #eadcc9; opacity:.9; }
+  .card::after  { content:""; position:absolute; inset:9mm; border:.3mm solid #d98a1c; }
+  .kicker { font-family:'Bebas Neue','Impact',sans-serif; letter-spacing:.35em; color:#d98a1c; font-size:5mm; }
+  h1 { font-family:'Bebas Neue','Impact',sans-serif; font-weight:400; font-size:16mm; line-height:.95; letter-spacing:.03em; margin:2mm 0 1mm; }
+  h2 { font-family:'Bebas Neue','Impact',sans-serif; font-weight:400; font-size:7mm; letter-spacing:.06em; color:#d98a1c; }
+  .zona { font-size:4.2mm; letter-spacing:.12em; text-transform:uppercase; margin-top:1mm; opacity:.9; }
+  .names { display:flex; gap:14mm; justify-content:center; margin:3.5mm 0 3mm; font-family:'Bebas Neue','Impact',sans-serif; font-size:7mm; letter-spacing:.08em; }
+  .names span { color:#d98a1c; margin-right:2mm; }
+  p { text-wrap:balance; font-size:4mm; line-height:1.4; max-width:150mm; }
+  p + p { margin-top:2.2mm; }
+  .big { font-weight:400; }
+  .sign { margin-top:3.5mm; font-family:'Bebas Neue','Impact',sans-serif; font-size:7mm; letter-spacing:.08em; }
+  @media print { html,body{background:none;} body{padding:0;} }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="kicker">★ &nbsp; BUONO REGALO &nbsp; ★</div>
+  <h1>Corso base<br>di BBQ per due</h1>
+  <h2>con Palos BBQ</h2>
+  <div class="zona">Zona Trentino</div>
+
+  <div class="names"><div><span>PER</span>Nano</div><div><span>DA</span>tuo fratello</div></div>
+
+  <p>Quest'anno niente calzini e niente cravatte: a Natale ti regalo <span class="big">una giornata di fuoco, fumo e carne fatta come si deve.</span></p>
+  <p>Impareremo insieme le basi del barbecue, e alla fine ci mangeremo quello che abbiamo cucinato.</p>
+  <p class="big">Porta l'appetito. Al resto ci pensa Palos.</p>
+
+  <div class="sign">Buon Natale! 🔥 Davide</div>
+</div>
+</body>
+</html>
